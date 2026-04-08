@@ -1,0 +1,36 @@
+{
+  "firestore": {
+    "database": "default",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "voice-to-notes-genai",
+          "appId": "1:431760362205:android:29cb51141a93ddcc516934",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "voice-to-notes-genai",
+          "configurations": {
+            "android": "1:431760362205:android:29cb51141a93ddcc516934",
+            "ios": "1:431760362205:ios:8b47f7a7420c3b0d516934",
+            "web": "1:431760362205:web:853e6f148e2040dd516934",
+            "windows": "1:431760362205:web:357182ce5f492586516934"
+          }
+        }
+      }
+    }
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

@@ -1,2 +1,16 @@
-# Voice-to-notes-GenAI-Assistant-for-lectures
-Voice-to-Notes GenAI Assistant for Lectures is an AI-based system that converts lecture audio into structured notes. It uses speech-to-text and NLP techniques to generate summaries, keywords, and organized content, helping students improve learning efficiency and reduce manual note-taking.
+# talk_to_text
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
